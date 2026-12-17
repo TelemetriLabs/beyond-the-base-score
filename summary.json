@@ -1,0 +1,35 @@
+{
+  "advisories": 50,
+  "score_records": 134,
+  "advisory_cve_pairs": 132,
+  "unique_cves": 127,
+  "severity": {
+    "Medium": 35,
+    "High": 66,
+    "Low": 7,
+    "Critical": 19
+  },
+  "medium_high_availability": 10,
+  "medium_high_integrity": 9,
+  "medium_both": 2,
+  "medium_either": 17,
+  "matched_7_5": 10,
+  "matched_7_5_impact": {
+    "C": 2,
+    "I": 1,
+    "A": 7
+  },
+  "siemens_titled_advisories": 28,
+  "conflicting_cve_scores": {
+    "CVE-2026-114938": [
+      [
+        6.6,
+        "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+      ],
+      [
+        8.1,
+        "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      ]
+    ]
+  }
+}

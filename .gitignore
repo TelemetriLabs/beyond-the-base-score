@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Third-party source snapshots
+/raw/
+/index.txt
