@@ -17,6 +17,7 @@ Matched 7.5 subset: exact AV:N/AC:L/PR:N/UI:N/S:U; exactly one of C/I/A is H, re
 Interpretation: CVSS impact metrics concern affected technical components, not measured plant/process consequences. No inference about exploitation probability, deployed reachability, safety risk or operational outage is warranted. Sample is vendor- and advisory-clustered (28 of 50 titles begin Siemens; some advisories contain many CVEs). No comparison to global prevalence.
 
 Reference: https://www.first.org/cvss/v3-1/specification-document
+
 Reference: https://www.first.org/cvss/v3-1/user-guide
 
 ## Reproduction
