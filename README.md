@@ -4,7 +4,9 @@ Collected 2026-12-17. Exploratory descriptive analysis, not a representative ind
 
 ## Selection
 Source: CISA's official CSAF repository, https://github.com/cisagov/CSAF.
+
 Index: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/index.txt.
+
 Select distinct paths matching 2026/icsa-26-DDD-NN.json, sort descending lexicographically, take first 50. Exclude ICSMA identifiers (not all medical-related products necessarily excluded). This is a reproducible advisory-ID selection, not selection by original vendor publication or last revision dates. Selected paths and the verified source revision are provided. Advisory IDs span 2026-11-17 to 2026-12-15; original vendor release dates may precede that window. All 50 fetched successfully. CSAF sources include republished vendor advisories. SHA-256 hashes and a verified source revision are provided because the source branch may change.
 
 ## Units and scoring
